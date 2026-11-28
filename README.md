@@ -1,2 +1,1 @@
-# cuub-station-ota
-CUUB POS kiosk OTA binaries (no source)
+CUUB POS kiosk OTA binaries. Source lives in the private POSapp repo.
